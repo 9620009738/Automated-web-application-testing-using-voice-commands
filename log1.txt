@@ -1,0 +1,34 @@
+File Analyzed: C:/Users/shrey/Desktop/main_proj/weblog.csv
+
+Total Requests: 1600
+
+Total Errors: 251
+
+Failure Rate: 1.57%
+
+Error Details (First 5):
+10.131.0.1,[29/Nov/2025:19:22:12,GET /robots.txt HTTP/1.1,404
+10.130.2.1,[30/Nov/2025:07:24:34,GET /robots.txt HTTP/1.1,404
+10.131.0.1,[30/Nov/2025:07:26:06,GET /robots.txt HTTP/1.1,404
+10.130.2.1,[30/Nov/2025:08:08:51,GET /robots.txt HTTP/1.1,404
+10.128.2.1,[30/Nov/2025:08:47:05,GET /favicon.ico HTTP/1.1,404
+
+--- Log Analysis Report ---
+
+              precision    recall  f1-score   support
+
+         200       0.96      0.98      0.97      2264
+       2025]       1.00      1.00      1.00         1
+       2025]       1.00      1.00      1.00         8
+         206       0.75      1.00      0.86         6
+         302       0.95      0.93      0.94       703
+         304       0.90      0.62      0.73       125
+         404       1.00      0.91      0.96        47
+   Assertion       1.00      1.00      1.00         2
+          No       1.00      1.00      1.00        45
+      dumped       1.00      1.00      1.00         1
+
+    accuracy                           0.95      3202
+   macro avg       0.96      0.94      0.95      3202
+weighted avg       0.95      0.95      0.95      3202
+
